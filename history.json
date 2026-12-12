@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-08-17 08:51 UTC",
-    "O_usd": 62.74,
-    "O_eur": 54.06,
-    "total_eur": 3243.41,
-    "XDWD_eur": 8.68,
-    "etf_shares": 373.4923,
-    "etf_shares_full": 373,
-    "eurusd": 1.1606
-  },
-  {
     "timestamp": "2026-08-17 09:50 UTC",
     "O_usd": 62.74,
     "O_eur": 54.08,
@@ -4998,5 +4988,15 @@
     "etf_shares": 429.3719,
     "etf_shares_full": 429,
     "eurusd": 1.0792
+  },
+  {
+    "timestamp": "2026-12-12 01:20 UTC",
+    "O_usd": 58.79,
+    "O_eur": 54.63,
+    "total_eur": 3277.66,
+    "XDWD_eur": 7.69,
+    "etf_shares": 426.2791,
+    "etf_shares_full": 426,
+    "eurusd": 1.0762
   }
 ]
